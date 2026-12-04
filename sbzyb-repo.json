@@ -9,8 +9,9 @@
       "description": "自定义强调色与外观风格，带独立界面和悬浮窗演示。",
       "author": "nidie2580",
       "homepage": "https://github.com/nidie2580/sbzyb-plugin-theme",
-      "zip": "https://raw.githubusercontent.com/nidie2580/sbzyb-plugin-theme/HEAD/dist/cn.sbzyb.plugin.theme-1.2.0.sbzp",
-      "sha256": "78a5d303950780aafc2f97947760d839fb70613855717ed95a801454f03026b3"
+      "zip": "https://gcore.jsdelivr.net/gh/nidie2580/sbzyb-plugin-theme@main/dist/cn.sbzyb.plugin.theme-1.2.0.sbzp",
+      "sha256": "78a5d303950780aafc2f97947760d839fb70613855717ed95a801454f03026b3",
+      "mirror": "https://raw.githubusercontent.com/nidie2580/sbzyb-plugin-theme/HEAD/dist/cn.sbzyb.plugin.theme-1.2.0.sbzp"
     },
     {
       "id": "cn.sbzyb.plugin.shelldemo",
@@ -19,8 +20,9 @@
       "description": "读取设备型号与系统版本，演示终端命令的授权与确认流程。",
       "author": "nidie2580",
       "homepage": "https://github.com/nidie2580/sbzyb-plugin-devinfo",
-      "zip": "https://raw.githubusercontent.com/nidie2580/sbzyb-plugin-devinfo/HEAD/dist/cn.sbzyb.plugin.shelldemo-1.1.0.sbzp",
-      "sha256": "a5b290da4b1685914ab54169eec2755b47d1d10c12e6e0623613fd4693259cab"
+      "zip": "https://gcore.jsdelivr.net/gh/nidie2580/sbzyb-plugin-devinfo@main/dist/cn.sbzyb.plugin.shelldemo-1.1.0.sbzp",
+      "sha256": "a5b290da4b1685914ab54169eec2755b47d1d10c12e6e0623613fd4693259cab",
+      "mirror": "https://raw.githubusercontent.com/nidie2580/sbzyb-plugin-devinfo/HEAD/dist/cn.sbzyb.plugin.shelldemo-1.1.0.sbzp"
     }
   ]
 }
