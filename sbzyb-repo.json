@@ -1,17 +1,28 @@
 {
   "schema": 1,
-  "name": "SBZYB 示例插件集",
+  "name": "SBZYB 官方插件集",
   "plugins": [
     {
       "id": "cn.sbzyb.plugin.theme",
       "name": "主题工坊",
-      "version": "1.3.0",
-      "description": "自定义强调色与外观风格，带独立界面；展示设备信息与悬浮窗。",
+      "version": "2.0.0",
+      "description": "四分块外观工作台：基础预设（M3/iOS/MiuiX/经典 + 三态色彩）、12 色角色细调、5 类控件样式独立覆盖、多套图标与弹簧动效参数调节。",
       "author": "nidie2580",
       "homepage": "https://github.com/nidie2580/sbzyb-plugin-theme",
-      "zip": "https://gcore.jsdelivr.net/gh/nidie2580/sbzyb-plugin-theme@main/dist/cn.sbzyb.plugin.theme-1.3.0.sbzp",
-      "sha256": "637c436046bfaad4f4b964c13db3f30b6080e13e1022730a1814e4c71b88d67e",
-      "mirror": "https://raw.githubusercontent.com/nidie2580/sbzyb-plugin-theme/HEAD/dist/cn.sbzyb.plugin.theme-1.3.0.sbzp"
+      "zip": "https://gcore.jsdelivr.net/gh/nidie2580/sbzyb-plugin-theme@main/dist/cn.sbzyb.plugin.theme-2.0.0.sbzp",
+      "sha256": "c13a2333f3384e5221e75851c4dcc99d0bd61e1c232477cc5d883b7d1b7d1c12",
+      "mirror": "https://raw.githubusercontent.com/nidie2580/sbzyb-plugin-theme/HEAD/dist/cn.sbzyb.plugin.theme-2.0.0.sbzp"
+    },
+    {
+      "id": "cn.sbzyb.plugin.iosui",
+      "name": "iOS 风格",
+      "version": "2.0.0",
+      "description": "Cupertino 视觉与胶囊导航：基于 UI 配置引擎 v2，一键切换浅色/深色/跟随系统、Phosphor 双色图标与 iOS 弹簧动效。",
+      "author": "nidie2580",
+      "homepage": "https://github.com/nidie2580/sbzyb-plugins",
+      "zip": "https://gcore.jsdelivr.net/gh/nidie2580/sbzyb-plugin-repo@main/dist/cn.sbzyb.plugin.iosui-2.0.0.sbzp",
+      "sha256": "50939e684e6917bf1bd7fd974a3f47d5ba62086adec7e2d9a246a23f9eb9c4be",
+      "mirror": "https://raw.githubusercontent.com/nidie2580/sbzyb-plugin-repo/HEAD/dist/cn.sbzyb.plugin.iosui-2.0.0.sbzp"
     },
     {
       "id": "cn.sbzyb.plugin.shelldemo",
